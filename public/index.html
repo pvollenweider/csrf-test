@@ -1,0 +1,27 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8"/>
+<title>Safari CSRF Repro</title>
+<style>
+body{font-family:Arial,sans-serif;max-width:900px;margin:40px auto;padding:20px}
+code{background:#f3f3f3;padding:2px 4px}
+pre{background:#f8f8f8;padding:12px;overflow:auto}
+.ok{color:green}.ko{color:red}
+</style>
+</head>
+<body>
+<h1>Safari CSRF Repro</h1>
+<p>This page loads <code>/csrf.js</code> which performs a token bootstrap request.</p>
+<ul>
+<li><code>?mode=sync</code> synchronous XHR (default)</li>
+<li><code>?mode=async</code> asynchronous XHR</li>
+<li><code>?header=0</code> disable custom header</li>
+<li><code>?cookie=1</code> set test cookie</li>
+<li><code>?delay=5000</code> delay response</li>
+</ul>
+<div id="status">Running test...</div>
+<script src="/csrf.js"></script>
+</body>
+</html>
